@@ -91,10 +91,9 @@ deployment and use of Uno Q devices in various scenarios
    :maxdepth: 1
    :caption: Play
 
-   first_boot_with_screen.rst 
    use_as_pc.rst 
-   workstation.rst 
-   aiot_edge_node.rst
+   use_with_pc.rst
+   arduino_ide.rst
 
 .. toctree::
    :maxdepth: 1
